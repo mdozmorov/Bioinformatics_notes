@@ -158,6 +158,12 @@ See [MDmisc notes](https://github.com/mdozmorov/MDmisc_notes) for other programm
 
 ### T2T genome
 
+- Naked Mole Rat T2T genome. Diploid, haplotype-resolved, with transcriptomes from 23 tissues, from both sexes. Queen/male/son trio, sequenced at 50x PacBio HiFi and Oxford Nanopore ONT sequencing. Annotated with genes, transposable elements. Chromosome 15 supergene structure, chromosome Y resolved. Contrastes with the genome of the Cape dune mole-rat. Data at [PRJEB108765](https://www.ebi.ac.uk/ena/browser/view/PRJEB108765). [GitHub](https://github.com/Heterocephalus-T2T/nmr-t2t-genome). <details>
+    <summary>Paper</summary>
+    Sokolowski, Dustin J., Alexander Nater, Mihai Miclăuș, et al. Decoding the Naked Mole-Rat Genome, Telomere to Telomere. bioRxiv 2026.10.14.758906; doi: https://doi.org/10.64898/2026.10.14.758906
+</details>
+
+
 - T2T-CHM13 genome assembly improves variant calling, reduces the reference mapping bias compared with hg38. Analysis of proximal +/-150bp sequences of ClinVar variants (read consensus from 1K project). TFBS, CpG sequences research. Sequence differences are available, OpenCRAVAT annotation for ClinVar at [OpenCravat Modules](https://run.opencravat.org/submit/nocache/index.html?store), “Clinvar T2T-hg38 comparator annotator”. [PacBam](https://bitbucket.org/CibioBCG/pacbam) for coverage and region summary files, pileups. [Code 1](https://github.com/demichelislab/ref_gen_comp), [Code 2](https://github.com/demichelislab/annotating_change_ref_genomes). <details>
     <summary>Paper</summary>
     Cherchi, Ilaria, Francesco Orlando, Orsetta Quaini, Marta Paoli, Yari Ciani, and Francesca Demichelis. T2T-CHM13 Reference Genome Reduces Mapping Bias and Enhances Alignment Accuracy at Disease-Associated Variants. https://doi.org/10.64898/2025.12.17.694618
